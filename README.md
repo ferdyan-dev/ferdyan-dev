@@ -14,5 +14,4 @@ Mahasiswa Sistem Informasi yang fokus mengembangkan aplikasi web modern, analisi
 - **data_mhs.cpp** — Program CLI manajemen data mahasiswa menggunakan Singly/Doubly Linked List serta algoritma sorting di C++.
 
 #### 📫 Terhubung
-- Email: *(masukkan email aktifmu)*
-- LinkedIn: *(masukkan link LinkedIn jika ada)*
+- LinkedIn: Ferdyan Khamil
