@@ -32,14 +32,14 @@ Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari ha
 ### `03` — TELEMETRY
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB&show_icons=true&hide_title=false&bg_color=0c0c0e&title_color=f4f1ea&icon_color=e85d22&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&bg_color=0c0c0e&title_color=f4f1ea&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="Top Languages" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=ferdyan-dev&show_icons=true&hide_title=false&bg_color=0c0c0e&title_color=f4f1ea&icon_color=e85d22&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferdyan-dev&layout=compact&bg_color=0c0c0e&title_color=f4f1ea&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=USERNAME_GITHUB&background=0c0c0e&border=27272a&stroke=27272a&ring=e85d22&fire=e85d22&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=e85d22&sideLabels=a1a1aa&dates=71717a&border_radius=8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=ferdyan-dev&background=0c0c0e&border=27272a&stroke=27272a&ring=e85d22&fire=e85d22&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=e85d22&sideLabels=a1a1aa&dates=71717a&border_radius=8" alt="GitHub Streak" />
 </div>
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
