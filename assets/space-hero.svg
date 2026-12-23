@@ -135,7 +135,7 @@
     <!-- Revealed User Name (GANTI "NAMA KAMU" DI SINI) -->
     <g clip-path="url(#name-reveal)">
       <text x="64" y="226" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="#f4f1ea">
-        NAMA KAMU
+        Ferdyan Khamil
       </text>
     </g>
 
