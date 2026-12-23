@@ -16,7 +16,7 @@
 | **Core Stack** | CSS, JavaScript, Tailwind CSS, React, Next.js, PHP, Laravel |
 | **Base** | Indonesia |
 
-Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari halaman landing hingga aplikasi web modern berbasis **React / Next.js** dengan dukungan backend **PHP / Laravel**.
+<!-- Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari halaman landing hingga aplikasi web modern berbasis **React / Next.js** dengan dukungan backend **PHP / Laravel**. -->
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
