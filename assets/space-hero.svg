@@ -5,9 +5,9 @@
       <rect x="64" y="138" width="0" height="122">
         <animate
           attributeName="width"
-          values="0; 0; 1072; 1072; 0"
-          keyTimes="0; 0.08; 0.44; 0.90; 1"
-          dur="8.5s"
+          values="0; 0; 1072; 1072; 0; 0"
+          keyTimes="0; 0.09; 0.30; 0.989; 0.99; 1"
+          dur="9s"
           repeatCount="indefinite" />
       </rect>
     </clipPath>
@@ -17,9 +17,9 @@
       <rect x="64" y="262" width="0" height="58">
         <animate
           attributeName="width"
-          values="0; 0; 1072; 1072; 0"
-          keyTimes="0; 0.22; 0.56; 0.90; 1"
-          dur="8.5s"
+          values="0; 0; 1072; 1072; 0; 0"
+          keyTimes="0; 0.16; 0.36; 0.989; 0.99; 1"
+          dur="9s"
           repeatCount="indefinite" />
       </rect>
     </clipPath>
@@ -114,7 +114,7 @@
 
     <!-- Top Telemetry Header -->
     <text x="64" y="42" class="mono" font-size="12" font-weight="600" letter-spacing="2" fill="#a1a1aa">
-      MISSION // <tspan fill="#f4f1ea">PORTFOLIO-01</tspan>  &#183;  BASE: <tspan fill="#f4f1ea">IDN</tspan>
+      MISSION // <tspan fill="#f4f1ea">PORTFOLIO</tspan>  &#183;  BASE: <tspan fill="#f4f1ea">IDN</tspan>
     </text>
 
     <g transform="translate(972, 31)">
@@ -126,7 +126,7 @@
 
     <!-- Section Index Label -->
     <text x="64" y="114" class="mono" font-size="12" font-weight="600" letter-spacing="3" fill="#e85d22">
-      [01]  IDENTIFICATION
+      IDENTIFICATION
     </text>
 
     <!-- Subtle Horizontal Flight Path Line -->
@@ -134,6 +134,12 @@
 
     <!-- Revealed User Name (GANTI "NAMA KAMU" DI SINI) -->
     <g clip-path="url(#name-reveal)">
+      <animate
+        attributeName="opacity"
+        values="1; 1; 0; 0"
+        keyTimes="0; 0.933; 0.989; 1"
+        dur="9s"
+        repeatCount="indefinite" />
       <text x="64" y="226" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="#f4f1ea">
         Ferdyan Khamil
       </text>
@@ -141,6 +147,12 @@
 
     <!-- Revealed Subtitle -->
     <g clip-path="url(#sub-reveal)">
+      <animate
+        attributeName="opacity"
+        values="1; 1; 0; 0"
+        keyTimes="0; 0.933; 0.989; 1"
+        dur="9s"
+        repeatCount="indefinite" />
       <text x="64" y="288" class="mono" font-size="18" font-weight="500" letter-spacing="1.6" fill="#d4d4d8">
         WEB DEVELOPER <tspan fill="#e85d22">//</tspan> FRONT-END SPECIALIST
       </text>
@@ -155,14 +167,20 @@
       REV. <tspan fill="#f4f1ea">2026.12</tspan>
     </text>
 
-    <!-- Minimal Editorial Apollo-Style Rocket (Sweeps across to reveal name) -->
+    <!-- Minimal Editorial Apollo-Style Rocket (Sweeps across to reveal name, then hides completely) -->
     <g>
       <animateTransform
         attributeName="transform"
         type="translate"
-        values="-180,204; -120,204; 1340,204; 1340,204; -180,204"
-        keyTimes="0; 0.06; 0.45; 0.96; 1"
-        dur="8.5s"
+        values="-220,204; -220,204; 1620,204; 1620,204; -220,204"
+        keyTimes="0; 0.044; 0.378; 0.99; 1"
+        dur="9s"
+        repeatCount="indefinite" />
+      <animate
+        attributeName="opacity"
+        values="0; 1; 1; 0; 0"
+        keyTimes="0; 0.044; 0.37; 0.378; 1"
+        dur="9s"
         repeatCount="indefinite" />
 
       <!-- Crisp Exhaust Line Trail -->
