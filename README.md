@@ -6,7 +6,7 @@
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### `01` — PROFILE MANIFEST
+### PROFILE MANIFEST
 
 | Field | Detail |
 | :--- | :--- |
@@ -20,7 +20,7 @@ Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari ha
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### `02` — FLIGHT SYSTEMS (TECH STACK)
+### FLIGHT SYSTEMS (TECH STACK)
 
 | Layer | Tools |
 | :--- | :--- |
@@ -29,7 +29,7 @@ Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari ha
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### `03` — TELEMETRY
+### TELEMETRY
 
 <div align="center">
   <img height="158" src="https://github-readme-stats.vercel.app/api?username=ferdyan-dev&show_icons=true&hide_title=false&bg_color=0c0c0e&title_color=f4f1ea&icon_color=e85d22&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="GitHub Stats" />
@@ -44,7 +44,7 @@ Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari ha
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### `04` — COMMUNICATIONS
+### COMMUNICATIONS
 
 <p>
   <a href="https://instagram.com/ferdyankml" target="_blank">
