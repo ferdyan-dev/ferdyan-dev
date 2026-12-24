@@ -6,7 +6,7 @@
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### PROFILE MANIFEST
+### PROFILE 
 
 | Field | Detail |
 | :--- | :--- |
