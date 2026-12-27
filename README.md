@@ -24,7 +24,7 @@
 
 | Layer | Tools |
 | :--- | :--- |
-| **Front-End** | ![CSS3](https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=f4f1ea) ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=f4f1ea) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=f4f1ea) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=f4f1ea) ![Next.js](https://img.shields.io/badge/Next.js-e85d22?style=flat-square&logo=nextdotjs&logoColor=0c0c0e) |
+| **Front-End** | ![CSS](https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=f4f1ea) ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=f4f1ea) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=f4f1ea) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=f4f1ea) ![Next.js](https://img.shields.io/badge/Next.js-e85d22?style=flat-square&logo=nextdotjs&logoColor=0c0c0e) |
 | **Back-End** | ![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=f4f1ea) ![Laravel](https://img.shields.io/badge/Laravel-e85d22?style=flat-square&logo=laravel&logoColor=0c0c0e) |
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
