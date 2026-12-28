@@ -32,8 +32,8 @@
 ### TELEMETRY
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=ferdyan-dev&show_icons=true&hide_title=false&bg_color=0c0c0e&title_color=f4f1ea&icon_color=e85d22&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferdyan-dev&layout=compact&bg_color=0c0c0e&title_color=f4f1ea&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ferdyan-dev&show_icons=true&hide_title=false&bg_color=0c0c0e&title_color=f4f1ea&icon_color=e85d22&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ferdyan-dev&layout=normal&bg_color=0c0c0e&title_color=f4f1ea&text_color=a1a1aa&border_color=27272a&border_radius=8" alt="Top Languages" />
 </div>
 
 <br />
