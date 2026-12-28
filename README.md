@@ -6,29 +6,15 @@
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### PROFILE 
-
-| Field | Detail |
-| :--- | :--- |
-| **Operator** | Ferdyan Khamil (`@ferdyan-dev`) |
-| **Role** | Web Developer — **Front-End Specialist** |
-| **Focus** | UI modern, responsif, performa cepat, dan kode rapi |
-| **Core Stack** | CSS, JavaScript, Tailwind CSS, React, Next.js, PHP, Laravel |
-| **Base** | Indonesia |
-
-<!-- Saya membangun antarmuka web yang bersih, cepat, dan mudah digunakan — dari halaman landing hingga aplikasi web modern berbasis **React / Next.js** dengan dukungan backend **PHP / Laravel**. -->
-
+<img src="assets/terminal.svg" width="100%" alt="Profil Ferdyan Khamil, Web Developer dan Front-End Specialist">
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
 ### Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="40" height="40" alt="C++" title="C++">&ensp;<img src="https://skillicons.dev/icons?i=cs&theme=dark" width="40" height="40" alt="C#" title="C#">&ensp;<img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" height="40" alt="Python" title="Python">&ensp;<img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" height="40" alt="JavaScript" title="JavaScript">&ensp;<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript" title="TypeScript">&ensp;<img src="https://skillicons.dev/icons?i=php&theme=dark" width="40" height="40" alt="PHP" title="PHP"> |
-| **Systems and scripting** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" height="40" alt="Linux" title="Linux"> |
-| **Web** | <img src="https://skillicons.dev/icons?i=html&theme=dark" width="40" height="40" alt="HTML" title="HTML">&ensp;<img src="https://skillicons.dev/icons?i=css&theme=dark" width="40" height="40" alt="CSS" title="CSS">&ensp;<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40" height="40" alt="Tailwind" title="Tailwind">&ensp;<img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="React" title="React">&ensp;<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt="Node.js" title="Node.js">&ensp;<img src="https://skillicons.dev/icons?i=npm&theme=dark" width="40" height="40" alt="npm" title="npm">&ensp;<img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="40" height="40" alt="Laravel" title="Laravel"> |
-| **Game and design** | <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="40" height="40" alt="Unity" title="Unity">&ensp;<img src="https://skillicons.dev/icons?i=figma&theme=dark" width="40" height="40" alt="Figma" title="Figma">&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva"> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git" title="Git">&ensp;<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="40" height="40" alt="VS Code" title="VS Code"> |
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Stack: C++, C#, Python, JavaScript, TypeScript, PHP, Linux, HTML, CSS, Tailwind, React, Node.js, npm, Laravel, Unity, Figma, Canva, Git, VS Code">
+</p>
+
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
 ### TELEMETRY
