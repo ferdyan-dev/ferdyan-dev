@@ -1,0 +1,52 @@
+name: telemetry
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Susun kartu terminal
+        run: |
+          python3 - << 'PY'
+          import base64, os, urllib.request
+
+          USER = "ferdyan-dev"
+          API = "https://github-stats-extended.vercel.app/api"
+          WARNA = "bg_color=1e2028&title_color=8bd5a0&text_color=d8dee9&hide_border=true"
+          CARDS = [  # url, x, y, lebar, tinggi
+              (f"{API}?username={USER}&show_icons=true&icon_color=4dd0e1&ring_color=ff5f67&{WARNA}", 16, 80, 425, 176),
+              (f"{API}/top-langs/?username={USER}&layout=normal&{WARNA}", 445, 80, 259, 176),
+              (f"https://streak-stats.demolab.com/?user={USER}&card_width=1000&background=1e2028&hide_border=true&stroke=2b2d37&ring=ff5f67&fire=ff5f67&currStreakNum=d8dee9&sideNums=d8dee9&currStreakLabel=8bd5a0&sideLabels=d8dee9&dates=4dd0e1", 16, 264, 688, 136),
+          ]
+
+          out = [
+              '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" width="720" font-family="Consolas,monospace" font-size="15" fill="#d8dee9">',
+              '<rect width="720" height="416" rx="10" fill="#1e2028"/>',
+              '<path d="M0 10Q0 0 10 0H710Q720 0 720 10V36H0Z" fill="#2b2d37"/>',
+              '<text x="360" y="23" text-anchor="middle" font-weight="bold">ferdyan@ferdyan-VivoBook: ~</text>',
+              '<circle cx="648" cy="18" r="8" fill="#ff9f1c"/><circle cx="674" cy="18" r="8" fill="#2a9d8f"/><circle cx="700" cy="18" r="8" fill="#e8175d"/>',
+              '<text x="16" y="64"><tspan fill="#ff5f67">&#10140;</tspan><tspan dx="16" fill="#4dd0e1">~</tspan><tspan dx="8">./telemetry</tspan></text>',
+          ]
+          for url, x, y, w, h in CARDS:
+              req = urllib.request.Request(url, headers={"User-Agent": "telemetry"})
+              data = urllib.request.urlopen(req, timeout=60).read()
+              if b"Something went wrong" in data:
+                  raise SystemExit("Layanan kartu sedang error, file lama dipertahankan")
+              b64 = base64.b64encode(data).decode()
+              out.append(f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="data:image/svg+xml;base64,{b64}"/>')
+          out.append("</svg>")
+
+          os.makedirs("assets", exist_ok=True)
+          open("assets/telemetry.svg", "w", encoding="utf-8").write("\n".join(out))
+          PY
+      - name: Commit hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg
+          git diff --cached --quiet || (git commit -m "update telemetry" && git push)
