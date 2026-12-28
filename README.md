@@ -1,10 +1,5 @@
 
 
-<img src="./assets/space-hero.svg" alt="Mission Control Banner" width="100%" />
-
-<br />
-
-<img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
 <img src="assets/terminal.svg" width="100%" alt="Profil Ferdyan Khamil, Web Developer dan Front-End Specialist">
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
