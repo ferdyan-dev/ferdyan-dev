@@ -20,13 +20,15 @@
 
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
-### FLIGHT SYSTEMS (TECH STACK)
+### Stack
 
-| Layer | Tools |
+| Area | Technologies |
 | :--- | :--- |
-| **Front-End** | ![CSS](https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=f4f1ea) ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=f4f1ea) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=f4f1ea) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=f4f1ea) ![Next.js](https://img.shields.io/badge/Next.js-e85d22?style=flat-square&logo=nextdotjs&logoColor=0c0c0e) |
-| **Back-End** | ![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=f4f1ea) ![Laravel](https://img.shields.io/badge/Laravel-e85d22?style=flat-square&logo=laravel&logoColor=0c0c0e) |
-
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="40" height="40" alt="C++" title="C++">&ensp;<img src="https://skillicons.dev/icons?i=cs&theme=dark" width="40" height="40" alt="C#" title="C#">&ensp;<img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" height="40" alt="Python" title="Python">&ensp;<img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" height="40" alt="JavaScript" title="JavaScript">&ensp;<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript" title="TypeScript">&ensp;<img src="https://skillicons.dev/icons?i=php&theme=dark" width="40" height="40" alt="PHP" title="PHP"> |
+| **Systems and scripting** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" height="40" alt="Linux" title="Linux"> |
+| **Web** | <img src="https://skillicons.dev/icons?i=html&theme=dark" width="40" height="40" alt="HTML" title="HTML">&ensp;<img src="https://skillicons.dev/icons?i=css&theme=dark" width="40" height="40" alt="CSS" title="CSS">&ensp;<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40" height="40" alt="Tailwind" title="Tailwind">&ensp;<img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="React" title="React">&ensp;<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt="Node.js" title="Node.js">&ensp;<img src="https://skillicons.dev/icons?i=npm&theme=dark" width="40" height="40" alt="npm" title="npm">&ensp;<img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="40" height="40" alt="Laravel" title="Laravel"> |
+| **Game and design** | <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="40" height="40" alt="Unity" title="Unity">&ensp;<img src="https://skillicons.dev/icons?i=figma&theme=dark" width="40" height="40" alt="Figma" title="Figma">&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="40" height="40" alt="Canva" title="Canva"> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git" title="Git">&ensp;<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="40" height="40" alt="VS Code" title="VS Code"> |
 <img src="./assets/space-divider.svg" alt="divider" width="100%" />
 
 ### TELEMETRY
