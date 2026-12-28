@@ -120,7 +120,7 @@
     <g transform="translate(972, 31)">
       <circle cx="0" cy="6" r="4" fill="#e85d22" class="blink" />
       <text x="12" y="10" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#e85d22">
-        STATUS: NOMINAL
+        STATUS: ACTIVE
       </text>
     </g>
 
