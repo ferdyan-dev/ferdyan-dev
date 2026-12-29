@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="15" fill="#d8dee9" xmlns:c2pa="http://c2pa.org/manifest">
 <rect width="720" height="360" rx="10" fill="#1e2028"/>
 <path d="M0 10Q0 0 10 0H710Q720 0 720 10V36H0Z" fill="#2b2d37"/>
-<text x="360" y="23" text-anchor="middle" font-weight="bold">ferdyan@ferdyan-VivoBook: ~</text>
+<text x="360" y="23" text-anchor="middle" font-weight="bold">ferdyan@ferdyan-dev: ~</text>
 <circle cx="648" cy="18" r="8" fill="#ff9f1c"/>
 <circle cx="674" cy="18" r="8" fill="#2a9d8f"/>
 <circle cx="700" cy="18" r="8" fill="#e8175d"/>
